@@ -1,16 +1,18 @@
-## Hi there 👋
+### Hi there, I'm Angel! 👋
 
-<!--
-**angeelflorees/angeelflorees** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Computer Science student, passionate about software development, clean code, and solving real-world problems. I'm actively building my skills and looking for opportunities to grow as a developer before graduation.
 
-Here are some ideas to get you started:
+#### 🚀 About Me
+* 💻 Currently studying Computer Science.
+* 📚 Deepening my knowledge in Data Structures and Object-Oriented Programming.
+* 🗣️ Actively improving my conversational and technical English.
+* 🎯 Goal: Land my first tech role, internship, or part-time job.
+* 🎵 Music: Big fan of Twenty One Pilots
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 🛠️ Tech Stack & Tools
+* **Languages:** Java, Python
+* **Version Control:** Git & GitHub
+
+#### 📫 How to reach me
+* **LinkedIn:** www.linkedin.com/in/angel-daniel-flores-romano-4b134b283
+* **Email:** angeldanfr@gmail.com
